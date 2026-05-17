@@ -1,0 +1,19 @@
+{
+  "name": "slide-agent",
+  "version": "0.1.0",
+  "description": "AI-native slide deck creation — design, build, and preview reveal.js + GSAP HTML presentations through natural language conversation. Auto-versioned with git, live preview, and AI image generation.",
+  "author": {
+    "name": "Lanbasara",
+    "url": "https://github.com/Lanbasara"
+  },
+  "license": "MIT",
+  "keywords": [
+    "slides",
+    "presentation",
+    "revealjs",
+    "gsap",
+    "html-slides",
+    "design-agent",
+    "content-creation"
+  ]
+}
